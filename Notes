@@ -1,0 +1,55 @@
+---
+
+## ✅ 6. Export Rule (Optional but Strong)
+
+Elastic allows exporting rules:
+
+### Go to:
+Security → Rules → Export → JSON
+
+Then add it as:
+
+📌 `rule-export.json`
+
+This shows real detection engineering skill.
+
+---
+
+## ✅ 7. Add This Project to Your Resume
+
+Replace this line:
+
+❌ Impossible Travel Detection System
+
+With:
+
+✅ Elastic SIEM Impossible Travel Detection Rule — Hi-Link (Sep 2025)
+
+Which matches your work experience  [oai_citation:0‡DDCV2026.docx](sediment://file_000000006b947230bda90f8b995fc7d5).
+
+---
+
+# ✅ What Recruiters Want to See
+
+If you post this repo, they instantly see:
+
+✅ Elastic SIEM Skills  
+✅ Detection Rule Engineering  
+✅ Microsoft 365 Security  
+✅ SOC Analyst Portfolio  
+✅ Real-world threat detection
+
+---
+
+# ⭐ Best Next Step (I Can Make It For You)
+
+If you want, I can generate the complete GitHub repo content for you right now:
+
+✅ Full README  
+✅ Clean KQL Query File  
+✅ MITRE mapping file  
+✅ Folder structure
+
+Just tell me:
+
+**Do you want this repo as 1 single detection rule repo, or a full pack of 5 Elastic rules?**
