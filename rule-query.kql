@@ -1,0 +1,6 @@
+event.dataset: o365.audit and
+event.provider: AzureActiveDirectory and
+event.action: UserLoggedIn and
+event.outcome: success and
+source.geo.country_name: * and
+o365.audit.UserId: *
